@@ -1,0 +1,13 @@
+name: location
+description: Local location wrapper for the gallery app.
+publish_to: 'none'
+version: 0.0.1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
